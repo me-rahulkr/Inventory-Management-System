@@ -1,0 +1,22 @@
+
+		Rahul-Inventory
+	 Phone No. 987xxxxx10, Delhi-110045
+===============================================
+ Customer Name: Sagar Singh
+ Ph no. :9173264850
+ Bill No. 8162949			Date: 08/09/2025
+===============================================
+ Product Name			QTY	Price
+===============================================
+        
+ Question Bank (Code=02)			2	Rs.500.0
+ Question Bank (Code=05)Eng			1	Rs.400.0
+ Bihar GST Rates			1	Rs.225.0
+ Central GST Act. 2017			2	Rs.400.0
+===============================================
+ Bill Amount				Rs.1525.0
+ Discount				Rs.76.25
+ Net Pay				Rs.1448.75
+===============================================
+
+        
